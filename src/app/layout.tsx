@@ -27,7 +27,7 @@ export default function RootLayout({
         className={`${vcrOSD.className} ${vcrOSD.variable} min-h-screen flex flex-col p-4 md:p-8 gap-8`}
       >
         <ThemeProvider>
-          <header className="pixel-box p-4">
+          <header className="pixel-box p-4 max-w-4xl w-full mx-auto">
             <div className="flex justify-between items-start mb-4">
               <Breadcrumbs />
               <ThemeToggle />
@@ -42,11 +42,11 @@ export default function RootLayout({
             </nav>
           </header>
 
-          <main className="flex-grow max-w-4xl w-full">
+          <main className="flex-grow max-w-4xl w-full mx-auto">
             {children}
           </main>
 
-          <footer className="pixel-box p-4 text-xs">
+          <footer className="pixel-box p-4 text-xs max-w-4xl w-full mx-auto">
             <p>
               &copy; {new Date().getFullYear()} - NO TRACKING - NO JS (ALMOST) - BUILT WITH NEXT.JS
             </p>
