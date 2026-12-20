@@ -22,6 +22,7 @@ export interface ProjectData {
   status?: string;
   repo?: string;
   schematicPdf?: string;
+  galleryTitle?: string;
   gallery?: ProjectGalleryItem[];
   contentHtml?: string;
 }
