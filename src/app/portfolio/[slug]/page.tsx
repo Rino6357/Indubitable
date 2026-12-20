@@ -73,7 +73,9 @@ export default async function ProjectPage({
 
         return (
           <section className="pixel-box p-6 space-y-4">
-            <h2 className="text-xl font-bold uppercase">Hardware Visuals</h2>
+            <h2 className="text-xl font-bold uppercase">
+              {projectData.galleryTitle || "Hardware Visuals"}
+            </h2>
             <div className={`grid grid-cols-1 ${gridColsClass} gap-4`}>
               {projectData.gallery.map((item, idx) => (
                 <figure
