@@ -17,7 +17,7 @@ gallery:
 
 ## Overview
 
-This project started with a straightforward goal: teach myself graphical application development in **C++ and SFML 3** completely from scratch. Years earlier, I had avoided graphics programming altogether and built a command-line version of **Extreme Tic-Tac-Toe** instead. Returning to C++ with no game-engine template or prior UI architecture background, I built the system from the ground up—letting real engineering friction drive each architectural refactor until a basic graphics interface grew into a reusable **2D game engine** powering a pixel-art Extreme Tic-Tac-Toe game (with custom sprites drawn by a friend).
+This project started with a straightforward goal: teach myself graphical application development in **C++ and SFML 3** completely from scratch. Years earlier, I had avoided graphics programming altogether and built a command-line version of **Extreme Tic-Tac-Toe** instead. Returning to C++ with no game-engine template or prior UI architecture background, I built the system from the ground up, bruteforcing each architectural refactor until a basic graphics interface grew into a reusable **2D game engine** powering a pixel-art Extreme Tic-Tac-Toe game (with custom sprites drawn by my friend Rami Farran).
 
 ```
   [ GAME LOOP (Game) ]  <-- Events, Resize, F11 Fullscreen, Mouse Coords
