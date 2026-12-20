@@ -151,3 +151,13 @@ a:hover {
     pointer-events: none;
   }
 }
+
+.project-figure img {
+  image-rendering: auto;
+}
+
+.pixel-box pre {
+  overflow-x: auto;
+  border: 1px solid var(--pixel-border);
+  padding: 0.75rem;
+}
