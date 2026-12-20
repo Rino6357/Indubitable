@@ -65,17 +65,23 @@ export default async function ProjectPage({
         )}
       </header>
 
-      {projectData.gallery && projectData.gallery.length > 0 && (
-        <section className="pixel-box p-6 space-y-4">
-          <h2 className="text-xl font-bold uppercase">Hardware Visuals</h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-            {projectData.gallery.map((item, idx) => (
-              <figure
-                key={item.src}
-                className={`project-figure border-2 border-[var(--pixel-border)] p-3 space-y-2 ${
-                  item.fullWidth ? "md:col-span-3" : ""
-                }`}
-              >
+      {projectData.gallery && projectData.gallery.length > 0 && (() => {
+        const regularCount = projectData.gallery.filter((item) => !item.fullWidth).length;
+        const useTwoCol = regularCount > 0 && regularCount <= 2;
+        const gridColsClass = useTwoCol ? "md:grid-cols-2" : "md:grid-cols-3";
+        const fullSpanClass = useTwoCol ? "md:col-span-2" : "md:col-span-3";
+
+        return (
+          <section className="pixel-box p-6 space-y-4">
+            <h2 className="text-xl font-bold uppercase">Hardware Visuals</h2>
+            <div className={`grid grid-cols-1 ${gridColsClass} gap-4`}>
+              {projectData.gallery.map((item, idx) => (
+                <figure
+                  key={item.src}
+                  className={`project-figure border-2 border-[var(--pixel-border)] p-3 space-y-2 ${
+                    item.fullWidth ? fullSpanClass : ""
+                  }`}
+                >
                 <a
                   href={item.src}
                   target="_blank"
@@ -93,11 +99,12 @@ export default async function ProjectPage({
                 <figcaption className="text-xs uppercase leading-snug">
                   FIG {String(idx + 1).padStart(2, "0")} {"//"} {item.caption}
                 </figcaption>
-              </figure>
-            ))}
-          </div>
-        </section>
-      )}
+                </figure>
+              ))}
+            </div>
+          </section>
+        );
+      })()}
 
       <div className="pixel-box p-6">
         <div
