@@ -21,9 +21,16 @@ export default function Portfolio() {
             className="pixel-box p-4 block hover:bg-background hover:text-foreground group no-underline"
           >
             <div className="space-y-2">
-              <h2 className="text-xl font-bold uppercase group-hover:bg-foreground group-hover:text-background inline-block px-1">
-                {project.title}
-              </h2>
+              <div className="flex flex-wrap items-baseline justify-between gap-2">
+                <h2 className="text-xl font-bold uppercase group-hover:bg-foreground group-hover:text-background inline-block px-1">
+                  {project.title}
+                </h2>
+                {project.status && (
+                  <span className="text-xs uppercase opacity-80">
+                    [{project.status}]
+                  </span>
+                )}
+              </div>
               <p className="text-sm">
                 {project.description}
               </p>

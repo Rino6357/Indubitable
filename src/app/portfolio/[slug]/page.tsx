@@ -29,8 +29,75 @@ export default async function ProjectPage({
             </span>
           ))}
         </div>
-        <p className="text-sm italic">Released: {projectData.date}</p>
+        <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm">
+          {projectData.status ? (
+            <p className="uppercase">Status: {projectData.status}</p>
+          ) : (
+            <p className="italic">Released: {projectData.date}</p>
+          )}
+          {projectData.status && (
+            <p className="italic">Updated: {projectData.date}</p>
+          )}
+        </div>
+        {(projectData.repo || projectData.schematicPdf) && (
+          <div className="flex flex-wrap gap-4 text-sm">
+            {projectData.repo && (
+              <a
+                href={projectData.repo}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-1"
+              >
+                [GITHUB REPO]
+              </a>
+            )}
+            {projectData.schematicPdf && (
+              <a
+                href={projectData.schematicPdf}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-1"
+              >
+                [SCHEMATIC PDF]
+              </a>
+            )}
+          </div>
+        )}
       </header>
+
+      {projectData.gallery && projectData.gallery.length > 0 && (
+        <section className="pixel-box p-6 space-y-4">
+          <h2 className="text-xl font-bold uppercase">Hardware Visuals</h2>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            {projectData.gallery.map((item, idx) => (
+              <figure
+                key={item.src}
+                className={`project-figure border-2 border-[var(--pixel-border)] p-3 space-y-2 ${
+                  item.fullWidth ? "md:col-span-3" : ""
+                }`}
+              >
+                <a
+                  href={item.src}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block no-underline hover:bg-transparent"
+                  title="Open full-resolution image"
+                >
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={item.src}
+                    alt={item.caption}
+                    className="w-full h-auto block bg-black"
+                  />
+                </a>
+                <figcaption className="text-xs uppercase leading-snug">
+                  FIG {String(idx + 1).padStart(2, "0")} {"//"} {item.caption}
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+        </section>
+      )}
 
       <div className="pixel-box p-6">
         <div
