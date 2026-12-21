@@ -12,5 +12,5 @@ And will be reborn forever.
 
 Sometimes it feels like my feet are too grounded,  
 And that if I lose my focus at the wrong moment,  
-I'll sink right into the limitless of [___] world,  
+I'll sink right into the limitless of the world,  
 Where my contribution to the air will be no more.

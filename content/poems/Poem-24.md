@@ -15,6 +15,6 @@ Do you feel accomplished climbing your staircase, with each rise one step closer
 
 Do you feel better about yourself, your success rooted on the failure of another?
 
-(Have you ever wondered thought the weight behind the kindness of your voice?)
+(Have you ever wondered the weight behind the kindness of your voice?)
 
 (Do you feel anything at all, hiding all that it took for you to speak so gently?)

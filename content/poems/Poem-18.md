@@ -17,7 +17,7 @@ One broken by the seas that part for thee.
 And carry do you the fragments of so,  
 And even if you’re a vessel, although,  
 I bare thanks to the joy you bestow,  
-And to the darkness you ca[___]elow.
+And to the darkness you carry below.
 
 (And when winter come and snows flow,  
 The time will have come for me to let go,  
